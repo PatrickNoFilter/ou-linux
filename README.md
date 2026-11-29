@@ -35,7 +35,7 @@ Wi-Fi, LAN, Bluetooth and sound).
 
 The ISO is **not** stored in this Git repository. GitHub rejects files larger
 than 100 MB in Git, and release assets are limited to 2 GB per file. The v77
-image is hosted on Cloudflare R2 and linked from the website above. The R2 endpoint was not reachable from the build machine, so the v77 object upload and link still need a final check.
+image is hosted on Cloudflare R2 and linked from the website above. The v77 object was uploaded and verified with a signed range request; the public r2.dev host is not reachable from the build machine, so the browser download link still needs a final check.
 
 Verify a downloaded image with:
 

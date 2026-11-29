@@ -21,8 +21,8 @@ Wi-Fi, LAN, Bluetooth and sound).
 
 ## Website & download
 
-- **Website:** https://ou-linux.salatigaeventmap.workers.dev (new Worker name; redeploy is required to activate it)
-- **Current live site:** https://ou-linux-akar.salatigaeventmap.workers.dev
+- **Website:** https://ou-linux.salatigaeventmap.workers.dev
+- **Legacy URL:** https://ou-linux-akar.salatigaeventmap.workers.dev (still responds)
 - **Direct ISO download:** https://pub-2ec95528c38340d6a3d88f97aa7449aa.r2.dev/OU-OS-Batang-Beta-V77.iso
 
 ## Latest ISO

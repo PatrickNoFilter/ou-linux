@@ -108,7 +108,7 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 7px 14px; font-size: .78rem; font-weight: 600;
   background: var(--white); color: var(--muted);
 }
-.badge-alpha { color: var(--orange-deep); border-color: #e7bda0; }
+.badge-beta { color: var(--orange-deep); border-color: #e7bda0; }
 .badge-dot, .strip-dot {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--orange); display: inline-block; flex: none;

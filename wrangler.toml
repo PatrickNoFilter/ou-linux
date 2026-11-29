@@ -1,6 +1,6 @@
 # Static OU Linux site deployed as a Worker with static assets.
 # Deploy command in Cloudflare: npx wrangler deploy
-name = "ou-linux-akar"
+name = "ou-linux"
 main = "src/index.js"
 compatibility_date = "2026-11-26"
 workers_dev = true

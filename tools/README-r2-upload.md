@@ -1,6 +1,6 @@
 # Hosting the OU Linux ISO on Cloudflare R2
 
-The ISO is 2.83 GiB — too large for Git, GitHub Releases (2 GB asset cap), and
+The ISO is 3.35 GiB — too large for Git, GitHub Releases (2 GB asset cap), and
 Cloudflare Workers request bodies (100 MB). **Do not build a Worker upload API**;
 it cannot accept this file. The right API is R2's S3-compatible object API.
 
@@ -52,12 +52,12 @@ content length near 3,037,724,672 bytes), then `sha256sum` the downloaded file.
 ## No-API alternative
 
 If you'd rather not create a token: in the R2 bucket, use **Upload** and drag in
-`OU-OS-Akar-Alpha-v36.iso`, enable public access, and send me the resulting URL.
+`OU-OS-Batang-Beta-V77.iso`, enable public access, and send me the resulting URL.
 I'll wire it into the site and verify it the same way.
 
 ## Card-free alternative: Internet Archive (recommended when R2 needs a card)
 
-R2 asks for a payment method. Internet Archive does not, and 2.83 GiB is well
+R2 asks for a payment method. Internet Archive does not, and 3.35 GiB is well
 within its limits (items up to ~100 GB, single files up to ~500 GB).
 
 1. Create a free account: https://archive.org/account/register.php
@@ -67,12 +67,12 @@ within its limits (items up to ~100 GB, single files up to ~500 GB).
    ~/.config/ou-archive.env
    IA_ACCESS_KEY_ID=...
    IA_SECRET_ACCESS_KEY=...
-   IA_IDENTIFIER=ou-linux-akar-akar-alpha-v36
+   IA_IDENTIFIER=ou-linux-batang-beta-v77
    ```
    The identifier must be globally unique on archive.org.
 4. Tell me the path. `tools/upload-iso-archive.sh` verifies the local SHA-256,
    installs its own CLI into `~/.local/share/ou-linux-ia-libs`, uploads with
    `--verify`, and prints the permanent URL:
-   `https://archive.org/download/<identifier>/OU-OS-Akar-Alpha-v36.iso`
+   `https://archive.org/download/<identifier>/OU-OS-Batang-Beta-V77.iso`
 5. I add that URL to `mirrors` in `site/site.config.js`, push to `main`, and
    verify the live download button and HTTP range response.

@@ -1,6 +1,6 @@
 # OU Linux website
 
-Static site for OU Linux (Orang Utan Distro), Akar Alpha series. Designed for
+Static site for OU Linux (Orang Utan Distro), Batang Beta series. Designed for
 Cloudflare Pages; it also opens directly from disk.
 
 ## Files
@@ -21,20 +21,20 @@ Cloudflare Pages; it also opens directly from disk.
    - add each public download URL to `mirrors`, e.g.
      ```js
      mirrors: [
-       { name: "Primary", url: "https://host/OU-OS-Akar-Alpha-v36.iso", note: "Direct download" }
+       { name: "Primary", url: "https://host/OU-OS-Batang-Beta-V77.iso", note: "Direct download" }
      ]
      ```
 3. Verify locally, then commit. With no mirror configured the page deliberately
    shows "ISO link not published yet" instead of a broken button.
 
-Compute the checksum with: `sha256sum OU-OS-Akar-Alpha-v36.iso`
+Compute the checksum with: `sha256sum OU-OS-Batang-Beta-V77.iso`
 
 ## Deploy to Cloudflare Pages
 
 Option A — connected to GitHub (recommended):
 
 1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** →
-   **Connect to Git** → select `PatrickNoFilter/ou-linux-akar`.
+   **Connect to Git** → select `PatrickNoFilter/ou-linux`.
 2. Build settings:
    - Framework preset: **None**
    - Build command: *(leave empty)*

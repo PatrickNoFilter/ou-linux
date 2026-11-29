@@ -12,9 +12,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import boto3
 from botocore.config import Config
 
-EXPECT_SHA = "a3d34fec32ca70133a5c45a4b643609118365a268f9a932464554066650cc779"
-EXPECT_SIZE = 3037724672
-KEY = "OU-OS-Akar-Alpha-v36.iso"
+EXPECT_SHA = "e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac"
+EXPECT_SIZE = 3599564800
+KEY = "OU-OS-Batang-Beta-V77.iso"
 PART_SIZE = 5 * 1024 * 1024
 WORKERS = 32
 
@@ -36,7 +36,7 @@ def main():
     for k in ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET"):
         if not env.get(k):
             raise SystemExit(f"Missing {k} in {env_path}")
-    iso = os.environ.get("ISO_PATH", "/home/desktop/OU OS/OU-OS-Akar-Alpha-v36.iso.bak")
+    iso = os.environ.get("ISO_PATH", "/home/desktop/OU OS/OU-OS-Batang-Beta-V77.iso.bak")
     bucket = env["R2_BUCKET"]
     if not os.path.isfile(iso):
         raise SystemExit(f"Cannot read ISO: {iso}")

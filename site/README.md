@@ -9,7 +9,7 @@ Cloudflare Pages; it also opens directly from disk.
 - `styles.css` — all styling
 - `app.js` — populates release details and download links
 - `site.config.js` — **the only file you edit for a new release**
-- `assets/` — optimized WebP versions of the logo, mascot, desktop screenshot and artwork
+- `assets/` — optimized WebP versions of the logo, mascot, desktop and interface screenshots, and artwork
 
 ## Publish a new ISO
 

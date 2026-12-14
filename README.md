@@ -43,6 +43,22 @@ Verify a downloaded image with:
 sha256sum OU-Linux-Cabang-Beta-V136.iso
 ```
 
+## Screenshots
+
+| Desktop | Applications |
+|---------|--------------|
+| <img src="site/assets/ou-desktop.webp" alt="OU Linux desktop with the panel at the top and the dock at the bottom" width="480"> | <img src="site/assets/ou-applications.webp" alt="Applications menu listing the installed apps and AI agents" width="480"> |
+| **Quick Settings** | **OU Settings** |
+| <img src="site/assets/ou-quick-settings.webp" alt="Quick Settings panel with Ethernet, sound, SSH, night mode and the date" width="480"> | <img src="site/assets/ou-settings-appearance-window.webp" alt="OU Settings window showing the Appearance page" width="480"> |
+| **OU Settings — Appearance** | **Terminal** |
+| <img src="site/assets/ou-settings-appearance.webp" alt="OU Settings appearance page with day and night themes, wallpaper and accent colours" width="480"> | <img src="site/assets/ou-terminal-monitor.webp" alt="OU Terminal running a system monitor with CPU, memory and disk usage" width="480"> |
+| **OU Update Manager** | **Files** |
+| <img src="site/assets/ou-update-manager.webp" alt="OU Update Manager reporting that no updates are available" width="480"> | <img src="site/assets/ou-files-home.webp" alt="File manager showing the home folders and mounted volumes" width="480"> |
+| **Files — Volumes** | **Image viewer** |
+| <img src="site/assets/ou-files-volumes.webp" alt="File manager showing mounted volumes including a Ventoy USB drive" width="480"> | <img src="site/assets/ou-image-viewer.webp" alt="Image viewer displaying a screenshot at a high zoom level" width="480"> |
+
+More screenshots and artwork are on the [website](https://ou-linux.salatigaeventmap.workers.dev).
+
 ## System identity
 
 ```

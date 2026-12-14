@@ -4,13 +4,13 @@
 window.OU_CONFIG = {
   project: "OU Linux",
   fullName: "Orang Utan Linux",
-  release: "Batang Beta v77",
-  version: "v77",
-  codename: "Batang",
+  release: "Cabang Beta v136",
+  version: "v136",
+  codename: "Cabang",
   status: "Beta",
-  file: "OU-OS-Batang-Beta-V77.iso",
-  sizeBytes: 3599564800,
-  sha256: "e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac",
+  file: "OU-Linux-Cabang-Beta-V136.iso",
+  sizeBytes: 3549417472,
+  sha256: "98d782077d8c5e4fac1ca5d83f4dde529fa420f038bdf00047208805a67ffedf",
   base: "Debian 13 (trixie)",
   desktop: "Xfce",
   sourceUrl: "https://github.com/PatrickNoFilter/ou-linux",
@@ -19,8 +19,8 @@ window.OU_CONFIG = {
   mirrors: [
     {
       name: "Cloudflare R2",
-      url: "https://pub-2ec95528c38340d6a3d88f97aa7449aa.r2.dev/OU-OS-Batang-Beta-V77.iso",
-      note: "Direct ISO download - 3.35 GiB"
+      url: "https://pub-2ec95528c38340d6a3d88f97aa7449aa.r2.dev/OU-Linux-Cabang-Beta-V136.iso",
+      note: "Direct ISO download - 3.31 GiB"
     }
   ]
 };

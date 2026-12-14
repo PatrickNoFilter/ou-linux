@@ -16,9 +16,9 @@
 set -euo pipefail
 
 ENV_FILE="${1:-$HOME/.config/ou-r2.env}"
-ISO="${ISO_PATH:-/home/desktop/OU OS/OU-OS-Batang-Beta-V77.iso}"
-OBJECT="${R2_OBJECT:-OU-OS-Batang-Beta-V77.iso}"
-EXPECT_SHA="${EXPECT_SHA:-e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac}"
+ISO="${ISO_PATH:-/home/desktop/Workplace/OU Linux/OU-Linux-Cabang-Beta-V136.iso}"
+OBJECT="${R2_OBJECT:-OU-Linux-Cabang-Beta-V136.iso}"
+EXPECT_SHA="${EXPECT_SHA:-98d782077d8c5e4fac1ca5d83f4dde529fa420f038bdf00047208805a67ffedf}"
 
 if [[ ! -r "$ENV_FILE" ]]; then
   echo "Cannot read credential file: $ENV_FILE" >&2

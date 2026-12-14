@@ -52,7 +52,7 @@ content length near 3,037,724,672 bytes), then `sha256sum` the downloaded file.
 ## No-API alternative
 
 If you'd rather not create a token: in the R2 bucket, use **Upload** and drag in
-`OU-OS-Batang-Beta-V77.iso`, enable public access, and send me the resulting URL.
+`OU-Linux-Cabang-Beta-V136.iso`, enable public access, and send me the resulting URL.
 I'll wire it into the site and verify it the same way.
 
 ## Card-free alternative: Internet Archive (recommended when R2 needs a card)
@@ -67,12 +67,12 @@ within its limits (items up to ~100 GB, single files up to ~500 GB).
    ~/.config/ou-archive.env
    IA_ACCESS_KEY_ID=...
    IA_SECRET_ACCESS_KEY=...
-   IA_IDENTIFIER=ou-linux-batang-beta-v77
+   IA_IDENTIFIER=ou-linux-cabang-beta-v136
    ```
    The identifier must be globally unique on archive.org.
 4. Tell me the path. `tools/upload-iso-archive.sh` verifies the local SHA-256,
    installs its own CLI into `~/.local/share/ou-linux-ia-libs`, uploads with
    `--verify`, and prints the permanent URL:
-   `https://archive.org/download/<identifier>/OU-OS-Batang-Beta-V77.iso`
+   `https://archive.org/download/<identifier>/OU-Linux-Cabang-Beta-V136.iso`
 5. I add that URL to `mirrors` in `site/site.config.js`, push to `main`, and
    verify the live download button and HTTP range response.

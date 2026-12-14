@@ -11,8 +11,8 @@ import sys
 import boto3
 from boto3.s3.transfer import TransferConfig
 
-EXPECT_SHA = "e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac"
-KEY = "OU-OS-Batang-Beta-V77.iso"
+EXPECT_SHA = "98d782077d8c5e4fac1ca5d83f4dde529fa420f038bdf00047208805a67ffedf"
+KEY = "OU-Linux-Cabang-Beta-V136.iso"
 
 
 def load_env(path):
@@ -33,7 +33,7 @@ def main():
     for k in ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET"):
         if not env.get(k):
             raise SystemExit(f"Missing {k} in {env_path}")
-    iso = os.environ.get("ISO_PATH", "/home/desktop/OU OS/OU-OS-Batang-Beta-V77.iso.bak")
+    iso = os.environ.get("ISO_PATH", "/home/desktop/Workplace/OU Linux/OU-Linux-Cabang-Beta-V136.iso")
     if not os.path.isfile(iso):
         raise SystemExit(f"Cannot read ISO: {iso}")
 
@@ -69,7 +69,7 @@ def main():
     head = s3.head_object(Bucket=env["R2_BUCKET"], Key=KEY)
     size = head["ContentLength"]
     print(f"Upload complete. Remote size: {size}", flush=True)
-    if size != 3599564800:
+    if size != 3549417472:
         raise SystemExit("Remote size mismatch")
     url = f"https://{env['R2_BUCKET']}.{env['R2_ACCOUNT_ID']}.r2.dev/{KEY}"
     print(f"ISO_URL={url}", flush=True)

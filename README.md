@@ -1,18 +1,18 @@
-# OU Linux — Batang (Beta)
+# OU Linux — Cabang (Beta)
 
 **OU Linux** (Orang Utan Linux) is a Debian 13 (`trixie`) based GNU/Linux
-distribution for the desktop. This repository documents the **Batang (Beta)**
+distribution for the desktop. This repository documents the **Cabang (Beta)**
 series.
 
 > ## ⚠️ Beta — test before use
 >
-> **Batang is in beta.** It is intended for testing and development
+> **Cabang is in beta.** It is intended for testing and development
 > only, not for production use. Installing or running this image
 > **may damage your computer**, cause loss of data, or leave the system
 > unbootable. Test it in a virtual machine or on a spare machine, back up
 > everything first, and do **not** install it on a computer you rely on.
 
-![OU Linux Batang Beta desktop with the Quick Settings panel open](assets/ou-linux-akar-alpha.png)
+![OU Linux Cabang Beta desktop with the Quick Settings panel open](assets/ou-linux-akar-alpha.png)
 
 The project branding uses the orangutan ("Orang Utan") mascot of the OU Linux
 distro. The default desktop is Xfce with the customized **OU Menu** launcher, configured
@@ -23,24 +23,24 @@ Wi-Fi, LAN, Bluetooth and sound).
 
 - **Website:** https://ou-linux.salatigaeventmap.workers.dev
 - **Legacy URL:** https://ou-linux-akar.salatigaeventmap.workers.dev (still responds)
-- **Direct ISO download:** https://pub-2ec95528c38340d6a3d88f97aa7449aa.r2.dev/OU-OS-Batang-Beta-V77.iso
+- **Direct ISO download:** https://pub-2ec95528c38340d6a3d88f97aa7449aa.r2.dev/OU-Linux-Cabang-Beta-V136.iso
 
 ## Latest ISO
 
 | Item | Value |
 |------|-------|
-| File | `OU-OS-Batang-Beta-V77.iso` |
-| Size | 3,599,564,800 bytes (~3.35 GiB) |
-| SHA-256 | `e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac` |
+| File | `OU-Linux-Cabang-Beta-V136.iso` |
+| Size | 3,549,417,472 bytes (~3.31 GiB) |
+| SHA-256 | `98d782077d8c5e4fac1ca5d83f4dde529fa420f038bdf00047208805a67ffedf` |
 
 The ISO is **not** stored in this Git repository. GitHub rejects files larger
-than 100 MB in Git, and release assets are limited to 2 GB per file. The v77
-image is hosted on Cloudflare R2 and linked from the website above. The v77 object was uploaded and verified with a signed range request; the public r2.dev host is not reachable from the build machine, so the browser download link still needs a final check.
+than 100 MB in Git, and release assets are limited to 2 GB per file. The v136
+image is hosted on Cloudflare R2 and linked from the website above. The v136 object was uploaded and verified with a signed range request, and the public download URL responds with HTTP 200 and the expected content length.
 
 Verify a downloaded image with:
 
 ```bash
-sha256sum OU-OS-Batang-Beta-V77.iso
+sha256sum OU-Linux-Cabang-Beta-V136.iso
 ```
 
 ## System identity

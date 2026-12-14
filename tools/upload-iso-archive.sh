@@ -5,16 +5,16 @@
 # Env file (chmod 600, never commit, never paste in chat):
 #   IA_ACCESS_KEY_ID=...
 #   IA_SECRET_ACCESS_KEY=...
-#   IA_IDENTIFIER=ou-linux-batang-beta-v77
+#   IA_IDENTIFIER=ou-linux-cabang-beta-v136
 #
 # Keys: https://archive.org/account/s3.php  (free account first)
 
 set -euo pipefail
 
 ENV_FILE="${1:-$HOME/.config/ou-archive.env}"
-ISO="${ISO_PATH:-/home/desktop/OU OS/OU-OS-Batang-Beta-V77.iso}"
-REMOTE_NAME="${REMOTE_NAME:-OU-OS-Batang-Beta-V77.iso}"
-EXPECT_SHA="${EXPECT_SHA:-e490c611ebaa9d9578f5f968d42683e56c9fea6a99fdf63a7cdac33592b9c8ac}"
+ISO="${ISO_PATH:-/home/desktop/Workplace/OU Linux/OU-Linux-Cabang-Beta-V136.iso}"
+REMOTE_NAME="${REMOTE_NAME:-OU-Linux-Cabang-Beta-V136.iso}"
+EXPECT_SHA="${EXPECT_SHA:-98d782077d8c5e4fac1ca5d83f4dde529fa420f038bdf00047208805a67ffedf}"
 IA_LIBS="${IA_LIBS:-$HOME/.local/share/ou-linux-ia-libs}"
 
 if [[ ! -r "$ENV_FILE" ]]; then
@@ -56,8 +56,8 @@ PYTHONPATH="$IA_LIBS" python3 -m internetarchive.cli.ia upload \
   --remote-name="$REMOTE_NAME" \
   --metadata="mediatype:data" \
   --metadata="collection:open_source_software" \
-  --metadata="title:OU Linux (Orang Utan) - Batang Beta v77 ISO" \
-  --metadata="description:Debian 13 based OU Linux Batang Beta v77 live ISO. SHA-256: $ACTUAL_SHA" \
+  --metadata="title:OU Linux (Orang Utan) - Cabang Beta v136 ISO" \
+  --metadata="description:Debian 13 based OU Linux Cabang Beta v136 live ISO. SHA-256: $ACTUAL_SHA" \
   --no-derive --verify --checksum --retries=5
 
 URL="https://archive.org/download/${IA_IDENTIFIER}/${REMOTE_NAME}"

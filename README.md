@@ -69,6 +69,21 @@ VERSION_CODENAME=batang
 ID_LIKE=debian
 ```
 
+## Tested hardware
+
+The Cabang Beta image has only been tested on the machine below. Other hardware may work, but it has not been verified.
+
+| | |
+|---|---|
+| CPU | Intel Core i5-6500 (4 cores, 4 threads, 3.20 GHz, VT-x) |
+| Graphics | Intel HD Graphics 530 (integrated) |
+| Memory | 16 GB (15 GiB usable) |
+| Storage | V-GEN08MX23AR512HYNVME 512 GB NVMe, Seagate ST3500312CS 500 GB SATA |
+| Motherboard | AFOX IH110-MA4 (BIOS 5.12, 2022-06-18) |
+| Network | Realtek RTL8111/8168/8411 Gigabit Ethernet |
+| Audio | Intel 100 Series/C230 HD Audio |
+| Display | 1920×1080 over HDMI |
+
 ## Components
 
 - [Debian](https://www.debian.org/) 13 (`trixie`) — base distribution

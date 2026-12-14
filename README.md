@@ -87,12 +87,19 @@ The Cabang Beta image has only been tested on the machine below. Other hardware 
 
 ## Components
 
+OU Linux develops its own desktop software in-house to complement the distribution.
+
 - [Debian](https://www.debian.org/) 13 (`trixie`) — base distribution
-- [OU Desktop](https://github.com/PatrickNoFilter/ou-desktop) — desktop shell, panel and session
 - [Xfce](https://xfce.org/) components used by OU Desktop: `xfwm4` (window manager) and `xfce4-settings`
+- [OU Desktop](https://github.com/PatrickNoFilter/ou-desktop) — desktop shell, panel and session
 - [OU Menu](https://github.com/PatrickNoFilter/xfce4-ou-menu-plugin) — customized panel launcher
 - [OU Setting](https://github.com/PatrickNoFilter/xfce4-ou-menu-plugin) — settings dialog for OU Menu; controls the day/night theme and the quick-settings opacity slider
 - [OU Quick Settings](https://github.com/PatrickNoFilter/ou-quick-settings) — Android-style tray panel for Wi-Fi, LAN, Bluetooth and sound
+- [OU File Manager](https://github.com/PatrickNoFilter/ou-file-manager) — Rust file manager
+- [OU Clip](https://github.com/PatrickNoFilter/ou-clip) — clipboard history manager
+- [OU Update Manager](https://github.com/PatrickNoFilter/ou-update-manager) — tray update manager with per-package risk assessment, impact analysis and recovery guidance
+- [OU Themes](https://github.com/PatrickNoFilter/ou-themes) — GTK/Xfce themes and icon sets
+- [OU Terminal](https://github.com/PatrickNoFilter/ou-terminal) — Rust terminal
 
 ## Credits
 
